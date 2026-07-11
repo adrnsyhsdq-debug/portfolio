@@ -74,10 +74,10 @@ export function HeroSection() {
     >
       <div className="perspective-deep flex h-full w-full items-center justify-center">
         <div data-hero-world className="preserve-3d relative flex h-full w-full items-center justify-center">
-          {/* Fullscreen B&W portrait backdrop */}
+          {/* Fullscreen B&W workspace backdrop */}
           <Image
-            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=2000&auto=format&fit=crop"
-            alt="Black and white portrait of Sidik Adriansyah"
+            src="/images/hero-backdrop.png"
+            alt=""
             fill
             priority
             sizes="100vw"
